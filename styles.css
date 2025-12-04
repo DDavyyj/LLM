@@ -1,0 +1,30 @@
+div[data-testid="stDownloadButton"] > button {
+    background-color: #71d775 !important;
+    color: white !important;
+    border-radius: 8px !important;
+    padding: 0.6em 1.2em !important;
+    border: none !important;
+    font-size: 16px !important;
+}
+
+div[data-testid="stDownloadButton"] > button:hover {
+    background-color: #65bc69 !important;
+}
+
+div[data-testid="stButton"] > button {
+    background-color: #ff80ab !important;  
+    color: white !important;
+    border: none !important;  
+    border-radius: 8px !important;
+    padding: 0.6em 1.2em !important;
+    font-size: 16px !important;
+    transition: 0.2s ease !important;
+}
+
+div[data-testid="stButton"] > button:hover {
+    background-color: #ff4081 !important; 
+    border: 2px solid #f50057 !important;
+    color: white !important;
+    transform: translateY(-2px) !important; 
+    box-shadow: 0 4px 10px rgba(255, 64, 129, 0.3) !important;
+}
